@@ -109,7 +109,7 @@ Firecrawl Cloud API
 
 ```bash
 # 类型检查
-pnpm check
+npm run check
 
 # 代码检查
 npm run lint
@@ -118,7 +118,7 @@ npm run lint
 npm run build
 
 # 生产启动
-pnpm start
+npm start
 ```
 
 ## 部署指南
@@ -174,7 +174,7 @@ AI信息抓取/
 
 ## 环境要求
 
-- Node.js 20 or >= 22
+- Node.js ^22.13.0 or >= 24 (Node.js 24 recommended)
 - TypeScript >= 5.0.0
 - Firecrawl API Key (免费额度 500 次/月)
 
