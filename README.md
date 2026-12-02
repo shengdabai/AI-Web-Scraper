@@ -40,7 +40,7 @@ AI信息抓取是一个基于 Firecrawl SDK 封装的 REST API 服务，为开�
 ### 1. 安装依赖
 
 ```bash
-pnpm install
+npm ci
 ```
 
 ### 2. 配置环境变量
@@ -61,7 +61,7 @@ CORS_ORIGIN=http://localhost:5173
 ### 3. 启动服务
 
 ```bash
-pnpm dev
+npm run dev
 ```
 
 服务运行在 `http://localhost:3000`，所有 8 个 API 端点立即可用。
@@ -112,10 +112,10 @@ Firecrawl Cloud API
 pnpm check
 
 # 代码检查
-pnpm lint
+npm run lint
 
 # 构建
-pnpm build
+npm run build
 
 # 生产启动
 pnpm start
@@ -174,7 +174,7 @@ AI信息抓取/
 
 ## 环境要求
 
-- Node.js >= 18.0.0
+- Node.js 20 or >= 22
 - TypeScript >= 5.0.0
 - Firecrawl API Key (免费额度 500 次/月)
 
