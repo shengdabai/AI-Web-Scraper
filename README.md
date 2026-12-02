@@ -4,7 +4,7 @@
 
 [![CI](https://github.com/shengdabai/ai-web-scraper/actions/workflows/ci.yml/badge.svg)](https://github.com/shengdabai/ai-web-scraper/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-MIT-green)]()
-[![Node](https://img.shields.io/badge/node-20+-brightgreen)]()
+[![Node](https://img.shields.io/badge/node-%5E22.13.0%20%7C%7C%20%3E%3D24-brightgreen)]()
 
 ## 产品简介
 

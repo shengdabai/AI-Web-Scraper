@@ -24,10 +24,10 @@ FIRECRAWL_API_KEY=your_api_key_here
 
 ```bash
 # 安装依赖（如果还未安装）
-pnpm install
+npm ci
 
 # 启动开发服务器
-pnpm run dev
+npm run dev
 ```
 
 服务启动后，API 将在 `http://localhost:3000/api/firecrawl` 可用。
