@@ -4,7 +4,7 @@
 
 [![CI](https://github.com/shengdabai/ai-web-scraper/actions/workflows/ci.yml/badge.svg)](https://github.com/shengdabai/ai-web-scraper/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-MIT-green)]()
-[![Node](https://img.shields.io/badge/node-20+-brightgreen)]()
+[![Node](https://img.shields.io/badge/node-%5E22.13.0%20%7C%7C%20%3E%3D24-brightgreen)]()
 
 ## 产品简介
 
@@ -40,7 +40,7 @@ AI信息抓取是一个基于 Firecrawl SDK 封装的 REST API 服务，为开�
 ### 1. 安装依赖
 
 ```bash
-pnpm install
+npm ci
 ```
 
 ### 2. 配置环境变量
@@ -61,7 +61,7 @@ CORS_ORIGIN=http://localhost:5173
 ### 3. 启动服务
 
 ```bash
-pnpm dev
+npm run dev
 ```
 
 服务运行在 `http://localhost:3000`，所有 8 个 API 端点立即可用。
@@ -109,16 +109,16 @@ Firecrawl Cloud API
 
 ```bash
 # 类型检查
-pnpm check
+npm run check
 
 # 代码检查
-pnpm lint
+npm run lint
 
 # 构建
-pnpm build
+npm run build
 
 # 生产启动
-pnpm start
+npm start
 ```
 
 ## 部署指南
@@ -174,7 +174,7 @@ AI信息抓取/
 
 ## 环境要求
 
-- Node.js >= 18.0.0
+- Node.js ^22.13.0 or >= 24 (Node.js 24 recommended)
 - TypeScript >= 5.0.0
 - Firecrawl API Key (免费额度 500 次/月)
 
