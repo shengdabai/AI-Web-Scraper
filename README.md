@@ -37,42 +37,36 @@ AI信息抓取是一个基于 Firecrawl SDK 封装的 REST API 服务，为开�
 
 ## 快速开始
 
-### 1. 安装依赖
+### 先验证本地服务（不需要 API Key）
+
+建议使用 Node.js 24。在一个终端启动：
 
 ```bash
+git clone https://github.com/shengdabai/AI-Web-Scraper.git
+cd AI-Web-Scraper
 npm ci
-```
-
-### 2. 配置环境变量
-
-```bash
-cp .env.example .env
-```
-
-编辑 `.env`，填入你的 Firecrawl API Key：
-
-```env
-FIRECRAWL_API_KEY=your_firecrawl_api_key_here
-PORT=3000
-NODE_ENV=development
-CORS_ORIGIN=http://localhost:5173
-```
-
-### 3. 启动服务
-
-```bash
 npm run dev
 ```
 
-服务运行在 `http://localhost:3000`，所有 8 个 API 端点立即可用。
+在另一个终端执行：
 
-### 4. 调用示例
+```bash
+curl --fail http://localhost:3000/api/firecrawl/health
+```
+
+返回 `success: true` 表示本地 API 已启动。健康检查不会联系 Firecrawl，也不会验证密钥或消耗 Firecrawl 额度。只在可信开发环境运行，不要把开发端口直接暴露到公网。
+
+### 再试真实抓取（会使用 Firecrawl 额度）
+
+如果还没有 `.env`，从仓库根目录执行 `cp .env.example .env`。在本地 `.env` 填入 `FIRECRAWL_API_KEY` 后重启开发服务，不要提交该文件。以下示例假定服务使用默认端口 `3000`，且从本机直连、未配置 `SCRAPER_API_TOKEN`。
+
+抓取请求会把目标 URL 或搜索词及相关选项发送给 Firecrawl，并使用密钥所属账户的额度。首次试用请用公开测试地址，不要发送带访问凭据的链接。
 
 ```bash
 # 单页抓取
 curl -X POST http://localhost:3000/api/firecrawl/scrape \
   -H "Content-Type: application/json" \
-  -d '{"url": "https://example.com", "formats": ["markdown"]}'
+  -d '{"url": "https://example.com", "options": {"formats": ["markdown"]}}'
 
 # 批量提取
 curl -X POST http://localhost:3000/api/firecrawl/batch-extract \
