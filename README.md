@@ -3,7 +3,7 @@
 > **一行代码提取任意网页的结构化数据** — 基于 Firecrawl 的智能网页抓取服务，提供 RESTful API + Chrome 扩展。
 
 [![CI](https://github.com/shengdabai/ai-web-scraper/actions/workflows/ci.yml/badge.svg)](https://github.com/shengdabai/ai-web-scraper/actions/workflows/ci.yml)
-[![License](https://img.shields.io/badge/license-MIT-green)]()
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Node](https://img.shields.io/badge/node-%5E22.13.0%20%7C%7C%20%3E%3D24-brightgreen)]()
 
 ## 产品简介
@@ -108,6 +108,9 @@ npm run check
 # 代码检查
 npm run lint
 
+# 运行测试
+npm test
+
 # 构建
 npm run build
 
@@ -161,6 +164,7 @@ AI信息抓取/
 ├── examples/                   # 调用示例
 ├── Dockerfile                  # 生产镜像
 ├── railway.json                # Railway 部署配置
+├── LICENSE                     # MIT 开源许可证
 └── .github/
     ├── FUNDING.yml             # GitHub 赞助
     └── workflows/ci.yml        # CI 自动化
@@ -171,6 +175,10 @@ AI信息抓取/
 - Node.js ^22.13.0 or >= 24 (Node.js 24 recommended)
 - TypeScript >= 5.0.0
 - Firecrawl API Key (免费额度 500 次/月)
+
+## 许可证
+
+本项目采用 [MIT License](LICENSE) 开源。
 
 ## 支持项目
 
